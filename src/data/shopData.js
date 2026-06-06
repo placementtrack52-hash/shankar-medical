@@ -15,8 +15,8 @@ export const shopInfo = {
   whatsappRaw: "918935972098",
   email: "medicalshankar022@gmail.com",
   address: "Samridhi Apartment, Block B, Adityapur PO+PS-ADITYAPUR , SARAIKELA-KHARSAWAN , 831013 ",
-  landmark: "Near sds tower kendugach adityapur saraikela kharshawa",
-  areas: ["Near sds tower kendugach adityapur saraikela kharshawa"],
+  landmark: "Near SDS Tower Kendugach Adityapur Saraikela Kharshawa",
+  areas: ["Near SDS Tower Kendugach Adityapur Saraikela Kharshawa"],
   googleMapsUrl: "https://www.google.com/maps/place/22%C2%B048'12.6%22N+86%C2%B007'45.4%22E/@22.8034863,86.1266998,17z/data=!3m1!4b1!4m4!3m3!8m2!3d22.8034863!4d86.1292747?hl=en&entry=ttu&g_ep=EgoyMDI2MDYwMS4wIKXMDSoASAFQAw%3D%3D",
   googleMapsEmbed:
     "https://maps.google.com/maps?q=22.8035,86.1292747&z=15&output=embed",
@@ -36,13 +36,13 @@ export const stats = [
 ];
 
 export const timings = [
-  { day: "Monday", open: "09:00", close: "21:00", isClosed: false },
-  { day: "Tuesday", open: "09:00", close: "21:00", isClosed: false },
-  { day: "Wednesday", open: "09:00", close: "21:00", isClosed: false },
-  { day: "Thursday", open: "09:00", close: "21:00", isClosed: false },
-  { day: "Friday", open: "09:00", close: "21:00", isClosed: false },
-  { day: "Saturday", open: "09:00", close: "21:00", isClosed: false },
-  { day: "Sunday", open: "09:00", close: "21:00", isClosed: false  },
+  { day: "Monday", open: "07:00", close: "22:30", isClosed: false },
+  { day: "Tuesday", open: "07:00", close: "22:30", isClosed: false },
+  { day: "Wednesday", open: "07:00", close: "22:30", isClosed: false },
+  { day: "Thursday", open: "07:00", close: "22:30", isClosed: false },
+  { day: "Friday", open: "07:00", close: "22:30", isClosed: false },
+  { day: "Saturday", open: "07:00", close: "22:30", isClosed: false },
+  { day: "Sunday", open: "07:00", close: "22:30", isClosed: false  },
 ];
 
 export const doctors = [
@@ -61,9 +61,9 @@ export const doctors = [
     ],
     experience: 20,
     consultationDays: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
-    consultationTime: { start: "10:00", end: "13:00" },
-    consultationTime2: { start: "17:00", end: "20:00" },
-    fee: "₹200",
+    consultationTime: { start: "19:00", end: "21:00" },
+    // consultationTime2: { start: "17:00", end: "20:00" },
+    fee: "₹400",
     expertise: [
       "Geriatric Medicine",
       "Diabetology",
